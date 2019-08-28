@@ -20,5 +20,5 @@ Actualmente existen diversas herramientas en el mercado que nos permiten la cola
 
 ![](https://www.e-encuesta.com/wp-content/uploads/2018/08/pantallas-encuesta-online_2.png)
 
-## Historias de usuario (incluir un enlace a Taiga)
+## Historias de usuario 
 https://tree.taiga.io/project/svega-equipo-rocket-2019-2
