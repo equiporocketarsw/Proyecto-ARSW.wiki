@@ -3,22 +3,14 @@
 ## Integrantes
 * David Eduardo Caycedo Moyano
 * Santiago Vega Romero 
+* Miguel Armando Sánchez Guluma
 
 ## Resumen
 
 ## Descripción 
-Actualmente existen diversas herramientas en el mercado que nos permiten la colaboración con grupos de trabajo. Son útiles pero nos limita bastante la forma en que nos comunicamos al dejar pocas opciones para la interacción entre el grupo. (Nombre) resuelve algunos de estos problemas permitiendo mas herramientas para la intercomunicación agilizando la planificación de los diferentes proyectos. Entre estas herramientas estaría chats y llamadas grupales, calendario con recordatorios de actividades, sistema de alerta para participantes con grandes periodos de inactividad, encuestas en tiempo real, entre otros. 
+En la actualidad ir a un parque de atracciones puede llegar a ser una tarea engorrosa, esto debido a la alta alfluencia de personas que se puede presentar en ciertos dias puede generar largas periodos de espera para subir a solo una atracción, haciendo que perdamos tiempo que podriamos gastar subiendonos a otras atracciones, comiendo o en otras actividades que se pueden realizar dentro del parque. **(Nombre del producto por definir)** pretende solucionar este problema.Este producto permitiria que cualquier usuario pueda realizar las filas en las diferentes atracciones de forma virtual. Un usuario ingresaria su numero de tiquete comprado(o varios en caso de venir en grupo) para entrar a un mapa del parque y seleccionaria la atracción a la que desea subirse. Dentro de la atraccion le apareceria el tiempo de espera aproximado para subir a esta y ya es opción del usuario si desea o no entrar a la cola virtual. Si es así al usuario se le genarara un numero aleatorio que le pediran en el momento que se suba a la atracción, mientras tanto puede ir haciendo cola en otra atracción si asi lo desea. Ademas de brindar los tiempos de espera de cada atraccion, **(Nombre del producto por definir)** tambien ofrecera la información que provee el mismo parque sobre cada atracción, como la restricciones o la altura requerida, ademas de que alertaria si se presenta algun incoveniente en la misma.
 
-* Un calendario nos permite una mejor visualización de las actividades pendientes.
 
-![](https://github.com/equiporocketarsw/Proyecto-ARSW/blob/master/img/Calendario.PNG)
-
-* Un chat grupal nos permite la comunicación instantánea entre nuestro grupo, una llamada de voz grupal nos permitiría una más directa y rápida para cuando sea necesario.
-![](https://cdn-images-1.medium.com/max/1024/1*d5D1T5ZGRRihVIE-G1fxhw.png)
-
-* Una encuesta nos permitiría agilizar la toma de decisiones entre el grupo además de darnos una mejor representación.
-
-![](https://www.e-encuesta.com/wp-content/uploads/2018/08/pantallas-encuesta-online_2.png)
 
 ## Historias de usuario 
-https://tree.taiga.io/project/svega-equipo-rocket-2019-2
+(En proceso)
