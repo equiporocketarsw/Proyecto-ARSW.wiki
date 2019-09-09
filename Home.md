@@ -15,4 +15,5 @@ En la actualidad ir a un parque de atracciones puede llegar a ser una tarea engo
 
 
 ## Historias de usuario 
-(En proceso)
+
+[Enlace a Taiga](https://tree.taiga.io/project/svega-equipo-rocket-2019-2/backlog)
