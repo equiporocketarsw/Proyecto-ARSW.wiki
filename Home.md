@@ -14,7 +14,7 @@ En la actualidad ir a un parque de atracciones puede llegar a ser una tarea engo
 
 
 * Un sistema de cola de espera virtual mejora la experiencia de los clientes
-![](https://www.google.com.co/url?sa=i&source=images&cd=&ved=2ahUKEwiPzrPEysTkAhVxx1kKHXWIB1EQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.itweb.co.za%2Fcontent%2FVKA3WwMdGxz7rydZ&psig=AOvVaw0Jq1EO60ri7WWzIsYJS0_K&ust=1568147425389476)
+![](https://www.itweb.co.za/static/pictures/2013/07/resized/-fs-Emerge-Queue-infographic.xl.jpg)
 
 * Un sistema de alertas en tiempo real permite al cliente mantenerse mejor informado sobre cada una de las atracciones. 
 ![](http://www.unidiversidad.com.ar/cache_2/oincs_473_945_c.jpg)
